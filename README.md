@@ -1,31 +1,71 @@
-# Real Estate NFT DApp
+# Mazaber - Ethiopian Digital Solutions
 
-## Technology Stack & Tools
+A modern Next.js website for Mazaber (mazaber.et), an Ethiopian digital solutions company.
 
-- Solidity (Writing Smart Contracts & Tests)
-- Javascript (React & Testing)
-- [Hardhat](https://hardhat.org/) (Development Framework)
-- [Ethers.js](https://docs.ethers.io/v5/) (Blockchain Interaction)
-- [React.js](https://reactjs.org/) (Frontend Framework)
+## Features
 
-## Requirements For Initial Setup
-- Install [NodeJS](https://nodejs.org/en/)
+- Modern, responsive design built with Next.js 14 and Tailwind CSS
+- Server-side rendering for optimal SEO
+- Mobile-first responsive layout
+- Clean, professional UI with Ethiopian identity
 
-## Setting Up
-### 1. Clone/Download the Repository
+## Pages
 
-### 2. Install Dependencies:
-`$ npm install`
+- **Home** - Hero section, services overview, stats, and call-to-action
+- **About** - Company mission, vision, values, and team information
+- **Services** - Detailed service offerings with features
+- **Contact** - Contact form and company information
 
-### 3. Run tests
-`$ npx hardhat test`
+## Tech Stack
 
-### 4. Start Hardhat node
-`$ npx hardhat node`
+- [Next.js 14](https://nextjs.org/) - React framework
+- [TypeScript](https://www.typescriptlang.org/) - Type safety
+- [Tailwind CSS](https://tailwindcss.com/) - Styling
+- [Lucide React](https://lucide.dev/) - Icons
 
-### 5. Run deployment script
-In a separate terminal execute:
-`$ npx hardhat run ./scripts/deploy.js --network localhost`
+## Getting Started
 
-### 7. Start frontend
-`$ npm run start`
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+2. Run the development server:
+   ```bash
+   npm run dev
+   ```
+
+3. Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Build for Production
+
+```bash
+npm run build
+npm start
+```
+
+## Project Structure
+
+```
+├── app/
+│   ├── globals.css      # Global styles
+│   ├── layout.tsx       # Root layout with header/footer
+│   ├── page.tsx         # Homepage
+│   ├── about/
+│   │   └── page.tsx     # About page
+│   ├── services/
+│   │   └── page.tsx     # Services page
+│   └── contact/
+│       └── page.tsx     # Contact page
+├── components/
+│   ├── Header.tsx       # Navigation header
+│   └── Footer.tsx       # Site footer
+├── public/              # Static assets
+└── ...config files
+```
+
+## Contact
+
+- Website: [mazaber.et](https://mazaber.et)
+- Email: info@mazaber.et
+- Location: Addis Ababa, Ethiopia
